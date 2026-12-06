@@ -7,33 +7,37 @@
     <title>AI Poem Generator</title>
   </head>
   <body>
-    <header>
-      <h1>AI Poem Generator</h1>
-    </header>
+    <div class="container">
+      <header>
+        <h1>AI Poem Generator</h1>
+      </header>
 
-    <main>
-      <form>
-        <input
-          type="text"
-          placeholder="Enter poem topic"
-          autocomplete="off"
-          autofocus
-          required
-        />
-        <input type="submit" />
-      </form>
-      <div id="poem">poem here</div>
-    </main>
+      <main>
+        <form>
+          <input
+            type="text"
+            placeholder="Enter poem topic"
+            autocomplete="off"
+            autofocus
+            required
+            class="instructions"
+          />
+          <input type="submit" class="button-submit" />
+        </form>
+        <div class="poem" id="poem">poem here</div>
+      </main>
 
-    <footer>
-      This AI project was coded by
-      <a href="https://github.com/sunnycodes69" target="_blank">Amanda Crespo</a
-      >,
-      <a href="https://github.com/sunnycodes69/poem-generator" target="_blank"
-        >open-sourced on GitHub</a
-      >, and hosted on
-      <a href="poem-generator-9gnb.netlify.app" target="_blank">Netlify</a>
-    </footer>
+      <footer>
+        This AI project was coded by
+        <a href="https://github.com/sunnycodes69" target="_blank"
+          >Amanda Crespo</a
+        >,
+        <a href="https://github.com/sunnycodes69/poem-generator" target="_blank"
+          >open-sourced on GitHub</a
+        >, and hosted on
+        <a href="poem-generator-9gnb.netlify.app" target="_blank">Netlify</a>
+      </footer>
+    </div>
     <script src="src/scripts.js"></script>
   </body>
 </html>

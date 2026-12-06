@@ -1,0 +1,71 @@
+body {
+  background-color: #50615b;
+}
+
+.container {
+  margin: 120px auto;
+  max-width: 600px;
+}
+
+a {
+  color: #a7b8be;
+}
+
+header {
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-weight: 800;
+  text-align: center;
+  font-size: 36px;
+  line-height: 1.5;
+  color: #d8d1c6;
+}
+
+main {
+  margin-bottom: 30px;
+}
+
+form {
+  padding: 30px;
+  background-color: #a7b8be;
+  border-radius: 6px;
+  display: flex;
+}
+
+.instructions {
+  padding: 16px;
+  border: 1px solid gray;
+  width: 80%;
+  font-size: 16px;
+  border-radius: 50px;
+  line-height: 20px;
+}
+
+.button-submit {
+  margin-left: 10px;
+  border: none;
+  border-radius: 50px;
+  width: 150px;
+  padding: 14px 24px;
+  background-color: #0b151d;
+  color: #d8d1c6;
+  font-size: 16px;
+}
+
+.poem {
+  font-size: 16px;
+  background-color: #a7b8be;
+  padding: 20px;
+  line-height: 2;
+  margin-top: 20px;
+  border-left: 3px solid #0b151d;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 30px;
+  color: #d8d1c6;
+}
